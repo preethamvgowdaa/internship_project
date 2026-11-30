@@ -1,0 +1,4 @@
+Model,CV AUC,Accuracy,Precision,Recall,F1,Test AUC
+Logistic Regression,0.748,0.679,0.546,0.66,0.597,0.742
+Random Forest,0.736,0.679,0.549,0.617,0.581,0.728
+Gradient Boosting,0.738,0.697,0.616,0.421,0.501,0.73

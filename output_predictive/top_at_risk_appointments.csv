@@ -1,0 +1,11 @@
+appointment_id,no_show_probability,specialty,mode,lead_time_days,previous_no_shows,reminder_sent
+762,0.98,Pediatrics,In-clinic,33,1,0
+2931,0.978,Orthopedics,In-clinic,50,0,0
+2737,0.968,Pediatrics,In-clinic,13,3,0
+1974,0.967,Pediatrics,In-clinic,2,3,0
+4934,0.953,Dermatology,In-clinic,14,3,0
+455,0.951,Dermatology,In-clinic,8,1,0
+2922,0.95,Pediatrics,In-clinic,3,2,0
+3099,0.948,Pediatrics,In-clinic,0,4,0
+908,0.944,Pediatrics,In-clinic,23,1,0
+5251,0.942,Orthopedics,In-clinic,3,3,0
