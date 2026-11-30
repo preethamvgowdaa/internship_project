@@ -1,4 +1,4 @@
-# Medailockr Internship - Data Analyst Projects (Healthcare Platform Analytics)
+# Internship - Data Analyst Projects (Healthcare Platform Analytics)
 ## Installation Guide
 1. Install Python 3.9+ (https://python.org)
 2. In this folder run: `pip install -r requirements.txt`
